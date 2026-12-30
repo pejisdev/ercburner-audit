@@ -22,6 +22,13 @@ contracts/burner/
 └── AVAXBurner.sol
 ```
 
+## Audit report
+
+The contracts were reviewed by [Cantina](https://cantina.xyz) (Cantina Managed review) from March 28 to April 4, 2025. The report is dated April 30, 2025.
+
+- Report: [audits/cantina-ercburner-2025-04.pdf](audits/cantina-ercburner-2025-04.pdf)
+- Original Cantina page: https://cantina.xyz/portfolio/9b634d6d-304d-462d-ab88-dcdc7bad5ecb
+
 ## Supported Networks and DEXs
 
 The contracts are designed to work with different DEX routers based on the network:
